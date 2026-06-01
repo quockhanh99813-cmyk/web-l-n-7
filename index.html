@@ -1,0 +1,885 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THỊNH VƯỢNG PHÁT | Showroom Xe Máy Uy Tín</title>
+    <meta name="description" content="THỊNH VƯỢNG PHÁT - Đại lý xe máy uy tín hàng đầu với hơn 10 năm kinh nghiệm. Showroom xe máy uy tín, dịch vụ chuyên nghiệp.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-0:#fffdfb;
+            --bg-1:#fffaf5;
+            --bg-2:#fff;
+            --surface:rgba(255,255,255,0.84);
+            --surface-strong:rgba(255,255,255,0.96);
+            --border:rgba(15,23,42,0.1);
+            --accent:#e11d48;
+            --accent-soft:#fb7185;
+            --accent-warm:#f59e0b;
+            --text:#111827;
+            --muted:#64748b;
+            --shadow:0 24px 70px -32px rgba(15,23,42,0.35);
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            background:
+                radial-gradient(circle at top, rgba(244,63,94,0.08), transparent 20%),
+                radial-gradient(circle at bottom, rgba(245,158,11,0.06), transparent 24%),
+                linear-gradient(180deg, #fffefd, #fffaf7 20%, #fff 100%);
+            color: var(--text);
+        }
+        .glass-panel {
+            background: var(--surface);
+            border-color: var(--border);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+        }
+        .section-title::after { content: ''; display:block; width:72px; height:4px; background: linear-gradient(90deg,var(--accent),var(--accent-warm)); border-radius:999px; margin-top:12px; }
+    </style>
+</head>
+<body class="text-slate-900 relative overflow-x-hidden">
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(239,68,68,0.16),_transparent_25%),radial-gradient(circle_at_bottom,_rgba(14,116,144,0.1,_transparent_20%)]"></div>
+    </div>
+
+    <div class="border-b border-slate-200 bg-white/90 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="assets/logo/Logo Thịnh Vượng Phát.png" alt="Logo Thịnh Vượng Phát" class="w-10 h-10 object-contain">
+                <div>
+                    <p class="text-lg font-bold tracking-wide text-slate-900">THỊNH VƯỢNG PHÁT</p>
+                    <p class="text-[10px] uppercase tracking-[0.28em] text-slate-500">Showroom Xe Máy Uy Tín</p>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+                <a href="#models" class="hover:text-slate-900 transition">Dòng xe</a>
+                <a href="#experience" class="hover:text-slate-900 transition">Trải nghiệm</a>
+                <a href="#quote" class="hover:text-slate-900 transition">Tư vấn</a>
+                <a href="#contact" class="hover:text-slate-900 transition">Liên hệ</a>
+            </div>
+            <a href="#quote" class="hidden lg:inline-flex px-4 py-2 rounded-full bg-red-600 hover:bg-red-500 text-sm font-semibold transition text-white">Nhận báo giá</a>
+        </div>
+    </div>
+
+    <!-- Hero Banner Slider -->
+    <section class="relative z-10">
+        <div class="max-w-7xl mx-auto px-4 pt-8 pb-0 flex flex-col md:flex-row items-center gap-10">
+            <div class="flex-1 text-center md:text-left">
+                <p class="inline-flex rounded-full bg-rose-600/10 text-rose-700 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.28em]">Showroom thế hệ mới</p>
+                <h1 class="mt-5 text-5xl md:text-6xl font-black tracking-tight leading-tight text-slate-900">
+                    THỊNH VƯỢNG PHÁT - Showroom Xe Máy Uy Tín
+                </h1>
+                <p class="mt-6 text-lg md:text-xl text-slate-600 max-w-xl mx-auto md:mx-0">
+                    Khám phá bộ sưu tập xe mới nhất, ưu đãi trả góp, dịch vụ hậu mãi và trải nghiệm lái thử chuẩn quốc tế.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#models" class="px-7 py-3 rounded-full bg-gradient-to-r from-rose-600 to-orange-400 hover:brightness-110 font-bold text-lg text-white shadow-lg shadow-rose-300/30 transition drop-shadow-[0_2px_8px_rgba(0,0,0,0.18)] border-2 border-white">Khám phá xe</a>
+                    <a href="#quote" class="px-7 py-3 rounded-full border-2 border-rose-400 bg-white hover:bg-rose-50 font-bold text-lg text-rose-700 transition drop-shadow-[0_2px_8px_rgba(0,0,0,0.12)]">Đăng ký tư vấn</a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center md:justify-end">
+                <div class="relative w-[340px] h-[220px] md:w-[420px] md:h-[270px] rounded-3xl overflow-hidden shadow-2xl shadow-rose-200/60 border-4 border-rose-300/30 bg-white">
+                    <img src="assets/logo/1957965_photo.jpg" alt="Yamaha Hero" class="absolute inset-0 w-full h-full object-cover brightness-95">
+                    <div class="absolute inset-0 bg-gradient-to-t from-white/40 via-white/10 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 bg-rose-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">Ưu đãi tháng 6: Trả góp 0%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1600" alt="Showroom xe máy" class="w-full h-full object-cover opacity-25 grayscale-[0.25] brightness-88">
+            <div class="absolute inset-0 bg-gradient-to-r from-white/85 via-white/70 to-white/55"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(244,63,94,0.12),_transparent_24%),radial-gradient(circle_at_right,_rgba(245,158,11,0.10),_transparent_28%)]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-16 lg:py-20 grid lg:grid-cols-[1.08fr_0.92fr] gap-10 items-center">
+            <div class="space-y-6">
+                <div class="inline-flex items-center rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.28em] text-rose-700">NEW ME DISCOVER</div>
+                <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-none text-slate-950 drop-shadow-[0_2px_10px_rgba(255,255,255,0.95)]">Khám phá <span class="text-rose-700">đam mê lái</span> cùng showroom chuẩn hãng.</h1>
+                <p class="max-w-2xl text-base md:text-lg text-slate-800 leading-relaxed drop-shadow-[0_1px_6px_rgba(255,255,255,0.88)]">Đại lý xe máy uy tín hàng đầu với hơn 10 năm kinh nghiệm. Showroom xe máy uy tín, dịch vụ chuyên nghiệp, trả góp 0%, bảo dưỡng, sửa chữa, thu mua đổi xe.</p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#models" class="px-5 py-3 rounded-full bg-gradient-to-r from-rose-600 to-orange-400 hover:brightness-110 font-semibold text-white shadow-lg shadow-rose-300/30 border-2 border-white transition drop-shadow-[0_2px_8px_rgba(0,0,0,0.18)]">Khám phá xe</a>
+                    <a href="#quote" class="px-5 py-3 rounded-full border-2 border-rose-400 bg-white hover:bg-rose-50 font-semibold text-rose-700 transition drop-shadow-[0_2px_8px_rgba(0,0,0,0.12)]">Đăng ký tư vấn</a>
+                </div>
+                <div class="grid grid-cols-3 gap-3 pt-2">
+                    <div class="glass-panel rounded-2xl p-4 border border-slate-200">
+                        <p class="text-2xl font-bold text-slate-900">4.9/5</p>
+                        <p class="text-[10px] uppercase tracking-[0.24em] text-slate-500 mt-1">đánh giá</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-4 border border-slate-200">
+                        <p class="text-2xl font-bold text-slate-900">1200+</p>
+                        <p class="text-[10px] uppercase tracking-[0.24em] text-slate-500 mt-1">xe bán</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-4 border border-slate-200">
+                        <p class="text-2xl font-bold text-slate-900">24/7</p>
+                        <p class="text-[10px] uppercase tracking-[0.24em] text-slate-500 mt-1">hỗ trợ</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-panel rounded-3xl border border-slate-200 p-6 shadow-2xl">
+                <div class="flex items-center justify-between mb-5">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-[0.26em] text-rose-600">Ưu đãi nổi bật</p>
+                        <h2 class="text-2xl font-bold mt-2 text-slate-900">Bảo hành +0% trả góp</h2>
+                    </div>
+                    <span class="rounded-full bg-emerald-100 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.24em] text-emerald-700">Hot</span>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-200">
+                    <img src="assets/logo/ngon.jpg" alt="Xe showroom" class="w-full h-52 object-cover">
+                </div>
+                <div class="mt-4 space-y-3 text-sm text-slate-800">
+                    <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3 border border-slate-200">
+                        <span><i class="fa-solid fa-circle-check text-rose-600 mr-2"></i> Lái thử miễn phí</span>
+                        <span class="font-semibold text-slate-900">Có</span>
+                    </div>
+                    <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3 border border-slate-200">
+                        <span><i class="fa-solid fa-shield-halved text-rose-600 mr-2"></i> Bảo hành hãng</span>
+                        <span class="font-semibold text-slate-900">3 năm</span>
+                    </div>
+                    <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3 border border-slate-200">
+                        <span><i class="fa-solid fa-credit-card text-rose-600 mr-2"></i> Trả góp linh hoạt</span>
+                        <span class="font-semibold text-slate-900">0%-12 tháng</span>
+                    </div>
+                </div>
+                <div class="mt-5 rounded-2xl bg-white p-5 border border-slate-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose-600 to-orange-500 flex items-center justify-center text-white"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <p class="font-bold text-slate-900">Tư vấn ngay 24/7</p>
+                            <p class="text-xs text-slate-500">02877716888 - nhận báo giá nhanh</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-700">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-600 mt-1"></i><span>Chọn mẫu xe phù hợp với ngân sách.</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-600 mt-1"></i><span>So sánh chi phí đăng ký, bảo hiểm, trả góp.</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-600 mt-1"></i><span>Lên lịch lái thử tại showroom gần nhất.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-6">
+        <div class="grid md:grid-cols-4 gap-3">
+            <div class="rounded-2xl bg-white border border-slate-200 p-4 hover:-translate-y-0.5 transition shadow-sm">
+                <p class="text-[10px] uppercase tracking-[0.24em] text-rose-600">Xe tay ga</p>
+                <h3 class="text-xl font-bold mt-2 text-slate-900">Thiết kế đô thị</h3>
+                <p class="text-sm text-slate-600 mt-1">Dòng xe tiện dụng, tiết kiệm và phù hợp cuộc sống thành phố.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-4 hover:-translate-y-0.5 transition shadow-sm">
+                <p class="text-[10px] uppercase tracking-[0.24em] text-rose-600">Xe số</p>
+                <h3 class="text-xl font-bold mt-2 text-slate-900">Mạnh mẽ bền bỉ</h3>
+                <p class="text-sm text-slate-600 mt-1">Mẫu xe cơ bản đến cao cấp, tối ưu cho di chuyển hàng ngày.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-4 hover:-translate-y-0.5 transition shadow-sm">
+                <p class="text-[10px] uppercase tracking-[0.24em] text-rose-600">Xe thể thao</p>
+                <h3 class="text-xl font-bold mt-2 text-slate-900">Phong cách cá tính</h3>
+                <p class="text-sm text-slate-600 mt-1">Dòng thể thao mạnh mẽ, đậm chất tốc độ và tạo hình.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-4 hover:-translate-y-0.5 transition shadow-sm">
+                <p class="text-[10px] uppercase tracking-[0.24em] text-rose-600">Xe điện</p>
+                <h3 class="text-xl font-bold mt-2 text-slate-900">Bền vững hiện đại</h3>
+                <p class="text-sm text-slate-600 mt-1">Giải pháp di chuyển xanh, tiết kiệm năng lượng, cá tính.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="max-w-7xl mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-6">
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-xl shadow-rose-100/60">
+                <p class="text-xs uppercase tracking-[0.24em] text-rose-600">Công nghệ & trải nghiệm</p>
+                <h2 class="section-title text-3xl font-bold mt-2 text-slate-900">Tại sao khách hàng chọn THỊNH VƯỢNG PHÁT?</h2>
+                <p class="text-sm text-slate-600 mt-3">Chúng tôi kết hợp dòng xe chuẩn thương hiệu, tư vấn tài chính minh bạch và quy trình mua xe rõ ràng để giảm rủi ro quyết định.</p>
+                <div id="techGrid" class="mt-5 grid gap-3"></div>
+            </div>
+
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-xl shadow-rose-100/60">
+                <div class="flex items-center justify-between mb-5">
+                    <div>
+                        <p class="text-xs uppercase tracking-[0.24em] text-rose-600">Khuyến mãi & cập nhật</p>
+                        <h2 class="text-3xl font-bold mt-2 text-slate-900">Nội dung mới mỗi tháng</h2>
+                    </div>
+                    <span class="rounded-full bg-red-100 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-red-700">Mới</span>
+                </div>
+                <div id="newsGrid" class="grid gap-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="max-w-7xl mx-auto px-4 py-12">
+        <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+                <p class="text-sm uppercase tracking-[0.24em] text-rose-600 font-bold">Danh mục xe</p>
+                <h2 class="section-title text-3xl font-bold mt-2">Khám phá dòng xe đang bán chạy</h2>
+            </div>
+            <p class="hidden md:block max-w-xl text-sm text-slate-500">Mỗi dòng xe đều được chuẩn hóa thông số, ưu đãi và dịch vụ hậu mãi nhằm giúp quyết định mua nhanh và chuyên nghiệp hơn.</p>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-3 mb-6">
+            <div>
+                <label class="block text-xs uppercase tracking-[0.2em] text-slate-500 mb-2">Thương hiệu</label>
+                <select id="brandFilter" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none">
+                    <option value="Tất cả">Tất cả</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs uppercase tracking-[0.2em] text-slate-500 mb-2">Loại xe</label>
+                <select id="typeFilter" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none">
+                    <option value="Tất cả">Tất cả</option>
+                </select>
+            </div>
+            <div class="md:col-span-2">
+                <label class="block text-xs uppercase tracking-[0.2em] text-slate-500 mb-2">Tìm nhanh</label>
+                <div class="relative">
+                    <input id="searchInput" type="text" placeholder="Tìm theo tên xe, dòng xe..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 outline-none">
+                    <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Khay lưới chứa danh sách sản phẩm xe tự động xếp nhiều hàng -->
+        <div id="productGrid" class="grid md:grid-cols-2 xl:grid-cols-4 gap-5"></div>
+    </section>
+
+    <!-- Service & Workshop Section -->
+    <section class="max-w-7xl mx-auto px-4 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+                <div class="aspect-video rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="assets/logo/2857a6bc458718dab354921b924248ca-2945835845211224351.jpg" alt="Dịch vụ bảo dưỡng" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 hidden md:block">
+                    <p class="text-3xl font-black text-rose-600">100%</p>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Phụ tùng chính hãng</p>
+                </div>
+            </div>
+            <div>
+                <p class="text-sm uppercase tracking-[0.24em] text-rose-600">Hậu mãi chuyên nghiệp</p>
+                <h2 class="section-title text-4xl font-bold mt-2">Hệ thống bảo dưỡng tiêu chuẩn quốc tế</h2>
+                <p class="text-slate-600 mt-6 leading-relaxed">Không chỉ bán xe, chúng tôi đồng hành cùng bạn trên mọi cung đường. Trung tâm dịch vụ của Thịnh Vượng Phát được trang bị máy móc hiện đại nhất cùng đội ngũ kỹ thuật viên hơn 10 năm kinh nghiệm.</p>
+                <div class="mt-8 grid grid-cols-2 gap-6">
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0"><i class="fa-solid fa-wrench"></i></div>
+                        <div><p class="font-bold text-slate-900">Bảo dưỡng nhanh</p><p class="text-xs text-slate-500">Hoàn thành trong 60 phút</p></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><i class="fa-solid fa-truck-medical"></i></div>
+                        <div><p class="font-bold text-slate-900">Cứu hộ 24/7</p><p class="text-xs text-slate-500">Hỗ trợ tận nơi tức thì</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="bg-slate-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm uppercase tracking-[0.24em] text-rose-600">Tin yêu từ khách hàng</p>
+            <h2 class="text-4xl font-bold mt-2 mb-12">Hơn 10,000 khách hàng đã chọn chúng tôi</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="flex text-amber-400 mb-4 justify-center"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-600 italic">"Nhân viên tư vấn rất nhiệt tình, mình mua xe trả góp mà thủ tục chỉ mất 15 phút. Xe giao tận nhà sạch sẽ, đúng hẹn."</p>
+                    <div class="mt-6 flex items-center justify-center gap-3">
+                        <img src="https://i.pravatar.cc/150?u=1" class="w-12 h-12 rounded-full border-2 border-rose-100">
+                        <div class="text-left"><p class="font-bold text-slate-900">Anh Tuấn Anh</p><p class="text-xs text-slate-500">Mua Honda ADV</p></div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="flex text-amber-400 mb-4 justify-center"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-600 italic">"Dịch vụ bảo dưỡng ở đây rất chuyên nghiệp. Phụ tùng chính hãng, thợ tay nghề cao, giá cả minh bạch không vẽ vời."</p>
+                    <div class="mt-6 flex items-center justify-center gap-3">
+                        <img src="https://i.pravatar.cc/150?u=2" class="w-12 h-12 rounded-full border-2 border-rose-100">
+                        <div class="text-left"><p class="font-bold text-slate-900">Chị Minh Thư</p><p class="text-xs text-slate-500">Mua PCX ĐB 2025</p></div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="flex text-amber-400 mb-4 justify-center"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-600 italic">"Thịnh Vượng Phát làm việc rất uy tín. Đăng ký biển số nhanh gọn, tặng kèm nhiều phụ kiện giá trị khi mua xe mới."</p>
+                    <div class="mt-6 flex items-center justify-center gap-3">
+                        <img src="https://i.pravatar.cc/150?u=3" class="w-12 h-12 rounded-full border-2 border-rose-100">
+                        <div class="text-left"><p class="font-bold text-slate-900">Anh Hoàng Nam</p><p class="text-xs text-slate-500">Mua Exciter 155</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-6">
+        <div class="grid lg:grid-cols-3 gap-5">
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-red-100 text-rose-700 flex items-center justify-center mb-4"><i class="fa-solid fa-ruler-combined"></i></div>
+                <h3 class="text-xl font-bold text-slate-900">Dòng xe đa dạng</h3>
+                <p class="text-sm text-slate-600 mt-2">Từ xe tay ga đô thị, xe số bền bỉ đến thể thao mạnh mẽ, tất cả đều có mức giá và cấu hình rõ ràng.</p>
+            </div>
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4"><i class="fa-solid fa-chart-line"></i></div>
+                <h3 class="text-xl font-bold text-slate-900">Tư vấn tài chính minh bạch</h3>
+                <p class="text-sm text-slate-600 mt-2">So sánh chi phí trước bạ, bảo hiểm, lăn bánh, và hỗ trợ trả góp linh hoạt ngay tại showroom.</p>
+            </div>
+            <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center mb-4"><i class="fa-solid fa-car-side"></i></div>
+                <h3 class="text-xl font-bold text-slate-900">Lái thử & chăm sóc hậu mãi</h3>
+                <p class="text-sm text-slate-600 mt-2">Đặt lịch lái thử, nhận tư vấn màu sắc, và hưởng quy trình bảo hành chuẩn showroom quốc tế.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-12 grid lg:grid-cols-[0.95fr_1.05fr] gap-6">
+        <div class="rounded-3xl bg-gradient-to-br from-[#f43f5e] via-[#e11d48] to-[#f59e0b] p-8 text-white shadow-2xl shadow-rose-950/30">
+            <p class="text-xs uppercase tracking-[0.24em] text-red-100">Quy trình mua xe</p>
+            <h2 class="text-3xl font-bold mt-2">Rút ngắn khoảng cách từ ý định đến sở hữu</h2>
+            <p class="text-sm text-red-50/90 mt-4">Ba bước rõ ràng giúp khách hàng chọn xe nhanh, hiểu giá cả đầy đủ, và nhận hỗ trợ ngay sau khi mua.</p>
+            <div class="mt-6 space-y-4">
+                <div class="flex gap-3 items-start rounded-2xl bg-white/10 p-4">
+                    <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold">1</div>
+                    <div><p class="font-semibold">Chọn mẫu xe & màu sắc</p><p class="text-xs text-red-50/80">Dễ dàng xem thông số, ưu đãi, và bộ sưu tập hình ảnh.</p></div>
+                </div>
+                <div class="flex gap-3 items-start rounded-2xl bg-white/10 p-4">
+                    <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold">2</div>
+                    <div><p class="font-semibold">Tư vấn chi phí & tài chính</p><p class="text-xs text-red-50/80">Lập kế hoạch trả góp, phí trước bạ, bảo hiểm, lăn bánh.</p></div>
+                </div>
+                <div class="flex gap-3 items-start rounded-2xl bg-white/10 p-4">
+                    <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold">3</div>
+                    <div><p class="font-semibold">Đặt lịch lái thử & nhận xe</p><p class="text-xs text-red-50/80">Xác nhận lịch bảo dưỡng, giấy tờ và giao xe nhanh chóng.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-6 shadow-xl shadow-rose-100/60">
+            <div class="flex items-center justify-between mb-4">
+                <div>
+                    <p class="text-sm uppercase tracking-[0.24em] text-rose-600">Tính nhanh chi phí</p>
+                    <h2 class="text-2xl font-bold mt-2 text-slate-900">Ước tính tổng chi phí lăn bánh</h2>
+                </div>
+                <span class="rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-700">Tạm tính</span>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="space-y-3">
+                    <label class="block text-sm font-medium text-slate-700">Chọn mẫu xe</label>
+                    <select id="calc-bike" class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm text-slate-900 outline-none">
+                        <option value="21000000" data-cc="155">TAILG F52 - 21.000.000 ₫</option>
+                        <option value="20650000 " data-cc="160">TAILG G71 - 20.650.000  ₫</option>
+                        <option value="22000000 " data-cc="125">DK Bike Roma - 22.000.000 ₫</option>
+                        <option value="15500000 " data-cc="110">WEEZEE PLUS 2 - 15.500.000  ₫</option>
+                        <option value="17000000" data-cc="160">CHALY 50 căm - 17.000.000 ₫</option>
+                        <option value="21700000" data-cc="125">CREA - 21.700.000  ₫</option>
+                        <option value="17000000" data-cc="160">CUP 81 - 17.000.000 ₫</option>
+                        <option value="18800000" data-cc="125">CUP 81 VICTORIA - 18.800.000  ₫</option>
+                    </select>
+                    <label class="block text-sm font-medium text-slate-700 mt-2">Khu vực đăng ký</label>
+                    <select id="calc-region" class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm text-slate-900 outline-none">
+                        <option value="TP">Thành phố lớn</option>
+                        <option value="TINH">Tỉnh thành khác</option>
+                    </select>
+                </div>
+                <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5">
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between"><span class="text-slate-600">Giá xe gốc</span><strong id="res-price" class="text-slate-900">0 ₫</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-600">Thuế trước bạ</span><strong id="res-tax" class="text-slate-900">0 ₫</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-600">Phí biển số</span><strong id="res-plate" class="text-slate-900">0 ₫</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-600">Bảo hiểm bắt buộc</span><strong id="res-ins" class="text-slate-900">66.000 ₫</strong></div>
+                        <div class="pt-3 border-t border-slate-200 flex justify-between items-center">
+                            <span class="font-bold text-slate-900">Tổng chi phí</span>
+                            <span id="res-total" class="text-2xl font-black text-rose-600">0 ₫</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote" class="max-w-7xl mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-6">
+            <div class="rounded-3xl bg-white border border-slate-200 p-8 shadow-xl shadow-rose-100/60">
+                <p class="text-xs uppercase tracking-[0.24em] text-rose-600">Đội tư vấn chuyên nghiệp</p>
+                <h2 class="text-3xl font-bold mt-2 text-slate-900">Nhận báo giá nhanh & lịch lái thử</h2>
+                <p class="text-sm text-slate-600 mt-3">Chia sẻ nhu cầu, đội ngũ sẽ liên hệ nhanh để tư vấn dòng xe phù hợp, giải pháp tài chính và lịch ghé showroom.</p>
+                <div class="mt-6 space-y-3 text-sm text-slate-700">
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-clock text-rose-600"></i><span>Phản hồi trong 30 phút</span></div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-rose-600"></i><span>8 showroom trên toàn quốc</span></div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-star text-rose-600"></i><span>Chất lượng dịch vụ đánh giá 4.9/5</span></div>
+                </div>
+            </div>
+
+            <form id="consultForm" class="rounded-3xl bg-white border border-slate-200 p-8 shadow-xl shadow-rose-100/60">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Họ và tên</label>
+                        <input type="text" required class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm outline-none text-slate-900">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Số điện thoại</label>
+                        <input type="tel" required class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm outline-none text-slate-900">
+                    </div>
+                </div>
+                <div class="mt-4 grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Dòng xe quan tâm</label>
+                        <select class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm outline-none text-slate-900">
+                            <option>TAILG F52</option>
+                            <option>TAILG G71</option>
+                            <option>DK Bike Roma</option>
+                            <option>WEEZEE PLUS 2</option>
+                            <option>CHALY 50 căm</option>
+                            <option>CREA</option>
+                            <option>CUP 81</option>
+                            <option>CUP 81 VICTORIA</option>
+                           
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Muốn lịch lái thử</label>
+                        <input type="date" class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm outline-none text-slate-900">
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <label class="block text-sm font-medium text-slate-700 mb-2">Ghi chú</label>
+                    <textarea rows="4" class="w-full rounded-xl bg-white border border-slate-300 px-3 py-2.5 text-sm outline-none text-slate-900" placeholder="Bạn cần tư vấn trả góp, màu xe, hoặc so sánh dòng xe"></textarea>
+                </div>
+                <button type="submit" class="mt-5 w-full rounded-xl bg-red-600 hover:bg-red-500 font-bold py-3 transition text-white">Gửi yêu cầu tư vấn</button>
+                <p id="consultMsg" class="mt-2 text-sm text-emerald-600 hidden">Yêu cầu đã được gửi. Tư vấn viên sẽ liên hệ trong thời gian sớm nhất.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="max-w-4xl mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <p class="text-sm uppercase tracking-[0.24em] text-rose-600">Hỗ trợ khách hàng</p>
+            <h2 class="text-4xl font-bold mt-2">Câu hỏi thường gặp</h2>
+        </div>
+        <div class="space-y-4">
+            <details class="group bg-white rounded-2xl border border-slate-200 p-6 [&_summary::-webkit-details-marker]:hidden">
+                <summary class="flex items-center justify-between cursor-pointer">
+                    <h3 class="text-lg font-bold text-slate-900">Thủ tục trả góp cần những giấy tờ gì?</h3>
+                    <span class="shrink-0 transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <div class="mt-4 text-slate-600 leading-relaxed">
+                    Tại Thịnh Vượng Phát, thủ tục trả góp cực kỳ đơn giản. Bạn chỉ cần CCCD gắn chip (đối với khách hàng từ 18 tuổi). Thời gian xét duyệt chỉ từ 15-30 phút, hỗ trợ nợ xấu tùy trường hợp.
+                </div>
+            </details>
+            <details class="group bg-white rounded-2xl border border-slate-200 p-6 [&_summary::-webkit-details-marker]:hidden">
+                <summary class="flex items-center justify-between cursor-pointer">
+                    <h3 class="text-lg font-bold text-slate-900">Chi phí lăn bánh bao gồm những gì?</h3>
+                    <span class="shrink-0 transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <div class="mt-4 text-slate-600 leading-relaxed">
+                    Giá lăn bánh = Giá xe (đã gồm VAT) + Thuế trước bạ + Phí biển số + Bảo hiểm dân sự bắt buộc. Bạn có thể sử dụng công cụ "Tính chi phí" ở phía trên để có con số chính xác nhất cho từng khu vực.
+                </div>
+            </details>
+            <details class="group bg-white rounded-2xl border border-slate-200 p-6 [&_summary::-webkit-details-marker]:hidden">
+                <summary class="flex items-center justify-between cursor-pointer">
+                    <h3 class="text-lg font-bold text-slate-900">Chính sách bảo hành tại showroom như thế nào?</h3>
+                    <span class="shrink-0 transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <div class="mt-4 text-slate-600 leading-relaxed">
+                    Tất cả xe mới bán ra đều được bảo hành chính hãng 3 năm hoặc 30,000km (tùy điều kiện nào đến trước). Ngoài ra, Thịnh Vượng Phát tặng thêm 2 năm bảo dưỡng miễn phí cho khách hàng thành viên.
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Comparison Bar -->
+    <div id="compareBar" class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-[0_-10px_40px_rgba(0,0,0,0.1)] z-[100] transform translate-y-full transition-transform duration-300">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-6" id="compareItems"></div>
+            <div class="flex gap-3">
+                <button onclick="closeCompare()" class="px-6 py-2 rounded-full border border-slate-300 text-slate-600 font-bold hover:bg-slate-50 transition text-sm">Hủy</button>
+                <button onclick="startCompare()" class="px-8 py-2 rounded-full bg-rose-600 text-white font-bold hover:bg-rose-500 transition shadow-lg shadow-rose-200 text-sm">So sánh ngay</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comparison Modal -->
+    <div id="compareModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-[110] hidden flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-5xl rounded-3xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
+            <div class="p-6 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                <h2 class="text-2xl font-black text-slate-900">So sánh chi tiết</h2>
+                <button onclick="hideCompareModal()" class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-500 hover:text-rose-600 transition"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="compareContent" class="p-6 overflow-y-auto grid grid-cols-3 gap-0 border-slate-100"></div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-slate-50 border-t border-slate-200 mt-12">
+        <div class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="assets/logo/Logo Thịnh Vượng Phát.png " alt="Logo Thịnh Vượng Phát" class="w-10 h-10 object-contain">
+                    <div>
+                        <p class="text-lg font-bold text-slate-900">THỊNH VƯỢNG PHÁT</p>
+                        <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Showroom Xe Máy Uy Tín</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed">Showroom xe máy hiện đại với chuẩn trải nghiệm cá nhân, dịch vụ hậu mãi và công cụ so sánh giá minh bạch.</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-3 text-slate-900">Truy cập nhanh</h3>
+                <ul class="space-y-2 text-sm text-slate-600">
+                    <li><a href="#models" class="hover:text-slate-900">Dòng xe</a></li>
+                    <li><a href="#experience" class="hover:text-slate-900">Trải nghiệm</a></li>
+                    <li><a href="#quote" class="hover:text-slate-900">Tư vấn mua xe</a></li>
+                    <li><a href="#contact" class="hover:text-slate-900">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-3 text-slate-900">Thông tin liên hệ</h3>
+                <ul class="space-y-2 text-sm text-slate-600">
+                    <li><i class="fa-solid fa-location-dot text-rose-600 mr-2"></i> 327 Đặng Thúc Vịnh, Đông Thạnh, HCM</li>
+                    <li><i class="fa-solid fa-phone text-rose-600 mr-2"></i>02877716888</li>
+                    <li><i class="fa-solid fa-envelope text-rose-600 mr-2"></i>lienhe@xemaythinhvuongphat.vn</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-3 text-slate-900">Kết nối</h3>
+                <div class="flex gap-3 text-xl text-slate-700">
+                    <a href="https://www.facebook.com/xemaygiasisaigon" target="_blank" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center hover:bg-red-600 hover:text-white"> <i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center hover:bg-red-600 hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@phuongbanxemay" target="_blank" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center hover:bg-red-600 hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <p class="mt-4 text-xs text-slate-500">© 2026 THỊNH VƯỢNG PHÁT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Khung Bong Bóng Tư Vấn + Back To Top -->
+    <div class="fixed bottom-6 right-6 z-[100] flex flex-col items-center gap-3">
+        <button id="backToTopBtn" onclick="scrollToTop()" class="w-12 h-12 rounded-full bg-white text-blue-600 border border-slate-200 flex items-center justify-center shadow-lg transition-all duration-300 translate-y-10 opacity-0 pointer-events-none hover:-translate-y-1 hover:bg-slate-50">
+            <i class="fa-solid fa-arrow-up text-lg"></i>
+        </button>
+
+        <button onclick="toggleChatWindow()" class="w-14 h-14 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-xl shadow-blue-500/30 transition-all duration-300 hover:scale-110 relative group">
+            <i class="fa-solid fa-comment-dots text-2xl group-hover:hidden"></i>
+            <i class="fa-solid fa-xmark text-2xl hidden group-hover:block"></i>
+            <span class="absolute top-0 right-0 w-3.5 h-3.5 bg-emerald-500 border-2 border-white rounded-full animate-pulse"></span>
+        </button>
+
+        <div id="chatWindow" class="fixed bottom-24 right-6 w-[360px] md:w-[380px] h-[550px] bg-white rounded-3xl shadow-2xl border border-slate-100 flex flex-col overflow-hidden transition-all duration-300 scale-95 opacity-0 pointer-events-none origin-bottom-right">
+            <div class="bg-blue-600 p-5 text-white">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1.5 text-xs text-blue-100/80"><i class="fa-solid fa-circle-info"></i><span>Hỗ trợ trực tuyến</span></div>
+                    <button onclick="toggleChatWindow()" class="text-white/80 hover:text-white transition"><i class="fa-solid fa-xmark text-lg"></i></button>
+                </div>
+                <h3 class="text-2xl font-bold mt-2">Xin chào! 👋</h3>
+                <p class="text-xs text-blue-100 mt-2 leading-relaxed">Chào bạn! THỊNH VƯỢNG PHÁT có thể giúp gì cho bạn? Hotline miễn phí: 1800 1588 (8h - 22h)</p>
+            </div>
+            <div class="flex-1 bg-slate-50 p-5 flex flex-col justify-between">
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm text-center my-auto">
+                    <h4 class="font-bold text-slate-800 text-base">Hãy bắt đầu trò chuyện</h4>
+                    <p class="text-xs text-slate-500 mt-1">Chúng tôi thường trả lời ngay khi được hỏi</p>
+                    <div class="flex items-center justify-center -space-x-2 my-5">
+                        <img src="https://i.pravatar.cc/100?u=tech1" class="w-9 h-9 rounded-full border-2 border-white object-cover">
+                        <img src="https://i.pravatar.cc/100?u=tech2" class="w-9 h-9 rounded-full border-2 border-white object-cover">
+                        <div class="w-9 h-9 rounded-full bg-emerald-500 text-white border-2 border-white text-[11px] font-bold flex items-center justify-center">+3</div>
+                    </div>
+                    <button onclick="startConversation()" class="w-full py-3 rounded-full border border-blue-600 text-blue-600 font-bold text-sm flex items-center justify-center gap-2 hover:bg-blue-50 transition-all"><i class="fa-solid fa-paper-plane text-xs"></i>Hội thoại mới</button>
+                </div>
+                <div class="text-center pt-2 border-t border-slate-200/60 text-[10px] text-slate-400 tracking-wide flex items-center justify-center gap-1"><i class="fa-solid fa-shield-halved text-blue-500 text-[9px]"></i><span>ONCUSTOMER POWERED BY TVP</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript xử lý tất cả tính năng trên trang -->
+    <script>
+        const showroomHighlights = [
+            {icon:'fa-rocket', title:'Tốc độ đưa ra quyết định', description:'Tổng hợp ưu đãi, thông số, giá bán, tài chính và lịch lái thử trong một luồng trải nghiệm.', accent:'text-red-300 bg-red-500/10'},
+            {icon:'fa-shield-halved', title:'Bảo hành & hậu mãi chuẩn hãng', description:'Hệ thống bảo hành rõ ràng, chăm sóc sau bán hàng chuyên nghiệp và đội ngũ hỗ trợ nhanh.', accent:'text-emerald-200 bg-emerald-500/10'},
+            {icon:'fa-gauge-high', title:'Công nghệ lái hiện đại', description:'Mẫu xe mới với phong cách thiết kế,nhận diện dòng xe, tiện ích thông minh và hiệu suất vượt trội.', accent:'text-cyan-200 bg-cyan-500/10'}
+        ];
+
+        const newsItems = [
+            {tag:'Khuyến mãi', title:'Ưu đãi đặc biệt tháng này', description:'Giảm thêm ưu đãi với bảo hành mở rộng và trả góp linh hoạt cho nhóm xe tay ga.', meta:'04/06/2026'},
+            {tag:'Sự kiện', title:'Lái thử xe tại showroom VIP', description:'Tham gia trải nghiệm xe miễn phí, so sánh mẫu xe và nhận tư vấn bảo trì chuyên sâu.', meta:'12/06/2026'},
+            {tag:'Tin mới', title:'Bộ sưu tập xe mới cập nhật', description:'Các dòng xe mới nhất được cập nhật with thông số, màu sắc và chính sách thu mua.', meta:'20/06/2026'}
+        ];
+
+        function renderHighlights(){
+            const target = document.getElementById('techGrid');
+            if(!target) return;
+            target.innerHTML = showroomHighlights.map(item => `
+                <article class="rounded-2xl bg-white border border-slate-200 p-4 transition hover:-translate-y-0.5 hover:border-rose-300">
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center"><i class="fa-solid ${item.icon}"></i></div>
+                        <div><h3 class="font-bold text-slate-900">${item.title}</h3><p class="text-sm text-slate-600 mt-1">${item.description}</p></div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function renderNews(){
+            const target = document.getElementById('newsGrid');
+            if(!target) return;
+            target.innerHTML = newsItems.map(item => `
+                <article class="rounded-2xl bg-slate-50 border border-slate-200 p-4 hover:border-rose-300 transition">
+                    <div class="flex items-center justify-between">
+                        <span class="rounded-full bg-red-100 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.24em] text-red-700">${item.tag}</span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] text-slate-500">${item.meta}</span>
+                    </div>
+                    <h3 class="mt-3 text-lg font-bold text-slate-900">${item.title}</h3>
+                    <p class="mt-2 text-sm text-slate-600">${item.description}</p>
+                </article>
+            `).join('');
+        }
+
+        const fallbackProducts = [
+    // 4 Xe Điện
+    {id:1,brand:'TAILG',tenXe:'TAILG F52',loaiXe:'Xe Điện',giaBan:21000000,discountPrice:21000000,dungTich:'Pin 60V',tieuHao:'60km/sạc',anh:'assets/xe/TAILG F52.png',badge:'Xe Điện',description:'TAILG F52 sở hữu động cơ mạnh mẽ, khả năng di chuyển linh hoạt trong đô thị.'},
+    {id:2,brand:'TAILG',tenXe:'TAILG G71',loaiXe:'Xe Điện',giaBan:20650000,discountPrice:20650000,dungTich:'Pin 60V',tieuHao:'60km/sạc',anh:'assets/xe/TAILG G71.png',badge:'Xe Điện',description:'TAILG G71 sở hữu động cơ mạnh mẽ, khả năng di chuyển linh hoạt trong đô thị.'},
+    {id:3,brand:'DK Bike',tenXe:'DK Bike Roma',loaiXe:'Xe Điện',giaBan:22000000,discountPrice:22000000,dungTich:'Pin 60V',tieuHao:'60km/sạc',anh:'assets/xe/DK Bike Roma.jpg',badge:'Xe Điện',description:'DK Bike Roma với phong cách thời trang, sang trọng, rất được ưa chuộng.'},
+    {id:4,brand:'WeeZee',tenXe:'WeeZee PLUS 2',loaiXe:'Xe Điện',giaBan:15500000,discountPrice:15500000,dungTich:'Pin 48V',tieuHao:'50km/sạc',anh:'assets/xe/WeeZee PLUS 2.jpg',badge:'Xe Điện',description:'Xe điện WeeZee nhỏ gọn, tiết kiệm, giải pháp di chuyển kinh tế.'},
+
+    // 4 Xe 50cc
+    {id:5,brand:'Honda',tenXe:'CHALY 50 căm',loaiXe:'Xe 50cc',giaBan:17000000,discountPrice:17000000,dungTich:'50cc',tieuHao:'1.3L/100km',anh:'assets/xe/CHALY 50 căm.webp',badge:'Xe 50cc',description:'Mẫu xe CHALY 50cc huyền thoại, thiết kế nhỏ gọn, bền bỉ theo thời gian.'},
+    {id:6,brand:'Honda',tenXe:'CREA',loaiXe:'Xe 50cc',giaBan:21700000,discountPrice:21700000,dungTich:'50cc',tieuHao:'1.5L/100km',anh:'assets/xe/CREA.jpg',badge:'Xe 50cc',description:'Xe ga CREA 50cc kiểu dáng thời trang, vận hành êm ái cho học sinh.'},
+    {id:7,brand:'Honda',tenXe:'CUP 81',loaiXe:'Xe 50cc',giaBan:17000000,discountPrice:17000000,dungTich:'50cc',tieuHao:'1.2L/100km',anh:'assets/xe/CUP 81.jpg',badge:'Xe 50cc',description:'CUP 81 phong cách cổ điển, động cơ 50cc tiết kiệm nhiên liệu tối đa.'},
+    {id:8,brand:'Honda',tenXe:'CUP 81 VICTORIA',loaiXe:'Xe 50cc',giaBan:18800000,discountPrice:18800000,dungTich:'50cc',tieuHao:'1.3L/100km',anh:'assets/xe/CUP 81 VICTORIA.jpg',badge:'Xe 50cc',description:'Phiên bản nâng cấp Victoria với màu sắc đa dạng, lựa chọn hoàn hảo cho học sinh.'}
+];
+        
+
+        let products = fallbackProducts;
+        const productGrid = document.getElementById('productGrid');
+        const brandFilter = document.getElementById('brandFilter');
+        const typeFilter = document.getElementById('typeFilter');
+        const searchInput = document.getElementById('searchInput');
+
+        function formatPrice(n){ return new Intl.NumberFormat('vi-VN').format(n) + ' ₫'; }
+
+        function updateFilters(list){
+            const brands = ['Tất cả', ...new Set(list.map(item => item.brand))];
+            const types = ['Tất cả', ...new Set(list.map(item => item.loaiXe))];
+            brandFilter.innerHTML = brands.map(value => `<option value="${value}">${value}</option>`).join('');
+            typeFilter.innerHTML = types.map(value => `<option value="${value}">${value}</option>`).join('');
+        }
+
+        function renderProducts(){
+            const brand = brandFilter.value;
+            const type = typeFilter.value;
+            const keyword = searchInput.value.toLowerCase();
+
+            const filtered = products.filter(item => {
+                const matchBrand = brand === 'Tất cả' || item.brand === brand;
+                const matchType = type === 'Tất cả' || item.loaiXe === type;
+                const matchKeyword = !keyword || [item.tenXe, item.brand, item.loaiXe].join(' ').toLowerCase().includes(keyword);
+                return matchBrand && matchType && matchKeyword;
+            });
+
+            productGrid.innerHTML = filtered.map(product => `
+            <article class="group rounded-3xl bg-white border border-slate-200 overflow-hidden hover:-translate-y-1 transition duration-300 shadow-lg shadow-slate-200/70">
+                <div class="relative h-52 overflow-hidden">
+                    <img src="${product.anh}" alt="${product.tenXe}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 brightness-95">
+                    <div class="absolute inset-0 bg-gradient-to-t from-white/70 via-white/10 to-transparent"></div>
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-rose-600 text-[10px] font-bold uppercase tracking-[0.2em] text-white">${product.badge}</span>
+                    <div class="absolute top-3 right-3 flex flex-col gap-2">
+                         <button onclick="addToCompare(${product.id})" class="w-8 h-8 rounded-full bg-white/90 backdrop-blur border border-slate-200 flex items-center justify-center text-slate-700 hover:bg-rose-600 hover:text-white transition shadow-sm" title="So sánh xe">
+                            <i class="fa-solid fa-scale-balanced text-xs"></i>
+                         </button>
+                    </div>
+                    <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/80 border border-slate-200 text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-700">${product.loaiXe}</span>
+                </div>
+                <div class="p-5">
+                    <div class="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-slate-500">
+                        <span>${product.brand}</span>
+                        <span>${product.dungTich}</span>
+                    </div>
+                    <h3 class="mt-3 text-xl font-bold text-slate-900">${product.tenXe}</h3>
+                    <p class="mt-2 text-sm text-slate-600 line-clamp-2">${product.description}</p>
+                    <div class="mt-4 flex items-end justify-between">
+                        <div>
+                            <p class="text-xs text-slate-500">Giá niêm yết</p>
+                            <p class="text-2xl font-black text-rose-600">${formatPrice(product.discountPrice)}</p>
+                            <p class="text-xs text-slate-500 line-through">${formatPrice(product.giaBan)}</p>
+                        </div>
+                        <a href="detail.html?id=${product.id}" class="rounded-full bg-slate-900 text-white px-4 py-2 text-sm font-bold hover:bg-rose-600 transition">Xem chi tiết</a>
+                    </div>
+                    <div class="mt-4 grid grid-cols-2 gap-2 text-xs text-slate-700">
+                        <div class="rounded-xl bg-slate-50 px-3 py-2 border border-slate-200"><i class="fa-solid fa-gas-pump text-rose-600 mr-2"></i>${product.tieuHao}</div>
+                        <div class="rounded-xl bg-slate-50 px-3 py-2 border border-slate-200"><i class="fa-solid fa-circle-check text-amber-600 mr-2"></i>${product.badge}</div>
+                    </div>
+                </div>
+            </article>
+            `).join('');
+
+            if (!filtered.length){
+                productGrid.innerHTML = '<div class="col-span-full rounded-3xl border border-dashed border-slate-300 p-10 text-center text-slate-400">Không tìm thấy mẫu xe phù hợp. Hãy thử từ khóa khác.</div>';
+            }
+        }
+
+        function init(){
+            // Đã ngắt nạp từ data.json để ưu tiên mảng tĩnh bên dưới hoạt động trực tiếp khi bạn sửa
+            updateFilters(products);
+            renderProducts();
+        }
+
+        [brandFilter, typeFilter, searchInput].forEach(el => el.addEventListener('input', renderProducts));
+
+        document.getElementById('consultForm').addEventListener('submit', function(event){
+            event.preventDefault();
+            document.getElementById('consultMsg').classList.remove('hidden');
+            this.reset();
+        });
+
+        function tinhChiPhi(){
+            const bikeSelect = document.getElementById('calc-bike');
+            const price = Number(bikeSelect.value);
+            const region = document.getElementById('calc-region').value;
+            const taxRate = region === 'TP' ? 0.05 : 0.02;
+            const tax = price * taxRate;
+            const plateFee = region === 'TP' ? (price < 40000000 ? 1000000 : 2000000) : 150000;
+            const insurance = 66000;
+            const total = price + tax + plateFee + insurance;
+            document.getElementById('res-price').innerText = formatPrice(price);
+            document.getElementById('res-tax').innerText = formatPrice(tax);
+            document.getElementById('res-plate').innerText = formatPrice(plateFee);
+            document.getElementById('res-total').innerText = formatPrice(total);
+        }
+
+        document.getElementById('calc-bike').addEventListener('change', tinhChiPhi);
+        document.getElementById('calc-region').addEventListener('change', tinhChiPhi);
+
+        // Comparison Logic
+        let compareList = [];
+        function addToCompare(id) {
+            const bike = products.find(p => p.id === id);
+            if (compareList.find(p => p.id === id)) return;
+            if (compareList.length >= 2) {
+                alert("Bạn chỉ có thể so sánh tối đa 2 xe cùng lúc.");
+                return;
+            }
+            compareList.push(bike);
+            updateCompareBar();
+        }
+
+        function removeFromCompare(id) {
+            compareList = compareList.filter(p => p.id !== id);
+            updateCompareBar();
+        }
+
+        function updateCompareBar() {
+            const bar = document.getElementById('compareBar');
+            const items = document.getElementById('compareItems');
+            if (compareList.length > 0) {
+                bar.classList.remove('translate-y-full');
+                items.innerHTML = compareList.map(p => `
+                    <div class="flex items-center gap-3 bg-slate-50 border border-slate-200 rounded-2xl pr-2 pl-4 py-2 relative">
+                        <span class="text-sm font-bold text-slate-900">${p.tenXe}</span>
+                        <button onclick="removeFromCompare(${p.id})" class="w-6 h-6 rounded-full bg-slate-200 text-slate-500 hover:bg-rose-100 hover:text-rose-600 flex items-center justify-center transition text-[10px]"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                `).join('');
+            } else {
+                bar.classList.add('translate-y-full');
+            }
+        }
+
+        function closeCompare() {
+            compareList = [];
+            updateCompareBar();
+        }
+
+        function startCompare() {
+            if (compareList.length < 2) {
+                alert("Vui lòng chọn 2 xe để so sánh.");
+                return;
+            }
+            const modal = document.getElementById('compareModal');
+            const content = document.getElementById('compareContent');
+            modal.classList.remove('hidden');
+
+            const p1 = compareList[0];
+            const p2 = compareList[1];
+
+            const specKeys = ["brand", "loaiXe", "dungTich", "tieuHao"];
+            const allSpecs = {...(p1.specs || {}), ...(p2.specs || {})};
+            const customKeys = Object.keys(allSpecs);
+
+            let html = `
+                <div class="border-b border-slate-100 py-6 bg-slate-50"></div>
+                <div class="border-b border-slate-100 py-6 px-4 bg-slate-50 text-center">
+                    <img src="${p1.anh}" class="w-full h-32 object-contain mb-4">
+                    <h3 class="font-black text-slate-900">${p1.tenXe}</h3>
+                </div>
+                <div class="border-b border-slate-100 py-6 px-4 bg-slate-50 text-center">
+                    <img src="${p2.anh}" class="w-full h-32 object-contain mb-4">
+                    <h3 class="font-black text-slate-900">${p2.tenXe}</h3>
+                </div>
+                
+                <div class="py-4 px-6 text-sm font-bold text-rose-600 bg-rose-50 col-span-3">Giá bán</div>
+                <div class="py-4 px-6 text-slate-500 border-b border-slate-100">Giá niêm yết</div>
+                <div class="py-4 px-6 font-bold text-slate-900 border-b border-slate-100">${formatPrice(p1.discountPrice)}</div>
+                <div class="py-4 px-6 font-bold text-slate-900 border-b border-slate-100">${formatPrice(p2.discountPrice)}</div>
+
+                <div class="py-4 px-6 text-sm font-bold text-rose-600 bg-rose-50 col-span-3">Thông số chung</div>
+            `;
+
+            specKeys.forEach(key => {
+                const label = key === 'brand' ? 'Thương hiệu' : (key === 'loaiXe' ? 'Loại xe' : (key === 'dungTich' ? 'Dung tích' : 'Tiêu hao'));
+                html += `
+                    <div class="py-4 px-6 text-slate-500 border-b border-slate-100">${label}</div>
+                    <div class="py-4 px-6 text-slate-900 border-b border-slate-100">${p1[key]}</div>
+                    <div class="py-4 px-6 text-slate-900 border-b border-slate-100">${p2[key]}</div>
+                `;
+            });
+
+            if (customKeys.length > 0) {
+                html += `<div class="py-4 px-6 text-sm font-bold text-rose-600 bg-rose-50 col-span-3">Chi tiết kỹ thuật</div>`;
+                customKeys.forEach(key => {
+                    html += `
+                        <div class="py-4 px-6 text-slate-500 border-b border-slate-100">${key}</div>
+                        <div class="py-4 px-6 text-slate-900 border-b border-slate-100">${p1.specs?.[key] || '-'}</div>
+                        <div class="py-4 px-6 text-slate-900 border-b border-slate-100">${p2.specs?.[key] || '-'}</div>
+                    `;
+                });
+            }
+
+            content.innerHTML = html;
+        }
+
+        function hideCompareModal() {
+            document.getElementById('compareModal').classList.add('hidden');
+        }
+
+        window.addEventListener('scroll', function() {
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('translate-y-10', 'opacity-0', 'pointer-events-none');
+                backToTopBtn.classList.add('translate-y-0', 'opacity-100');
+                backToTopBtn.style.pointerEvents = 'auto';
+            } else {
+                backToTopBtn.classList.add('translate-y-10', 'opacity-0', 'pointer-events-none');
+                backToTopBtn.style.pointerEvents = 'none';
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleChatWindow() {
+            const chatWindow = document.getElementById('chatWindow');
+            const isOpen = !chatWindow.classList.contains('scale-95');
+
+            if (isOpen) {
+                chatWindow.classList.add('scale-95', 'opacity-0', 'pointer-events-none');
+            } else {
+                chatWindow.classList.remove('scale-95', 'opacity-0', 'pointer-events-none');
+            }
+        }
+
+        function startConversation() {
+            alert("Cảm ơn bạn! Hệ thống đang kết nối with tư vấn viên khu vực gần nhất...");
+        }
+
+        window.addEventListener('load', function(){
+            tinhChiPhi();
+            renderHighlights();
+            renderNews();
+            init();
+        });
+    </script>
+</body>
+</html>
